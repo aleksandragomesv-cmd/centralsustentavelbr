@@ -1366,3 +1366,33 @@ $endereco = [
   gtag('js', new Date());
 </script>
 
+<!-- Event snippet for Visualização de página (1) conversion page -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18470907758/lOW1CNbrp8odEO7ezudE',
+      'value': 1.0,
+      'currency': 'BRL'
+  });
+</script>
+
+
+<!-- Event snippet for Visualização de página (1) conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18470907758/lOW1CNbrp8odEO7ezudE',
+      'value': 1.0,
+      'currency': 'BRL',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+
